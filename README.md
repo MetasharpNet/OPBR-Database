@@ -31,6 +31,12 @@ Current Tiers List (2024-02-22) : https://tiermaker.com/user/16120932
 
 ![image](https://github.com/MetasharpNet/OPBR-Database/assets/70144948/4fadea33-54d5-43e9-96c6-e940a75f0c81)
 
+## How to support?
+
+1- Star this github repository
+
+2- Tip me on : https://ko-fi.com/metasharp
+
 **One Piece Bounty Rush Excel DataBase (English)**
 
 - Every characters of the game and their support tags
